@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# local meeting logs (copy the ones you want to share into examples/)
+meetings/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

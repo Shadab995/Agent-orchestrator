@@ -1,0 +1,11 @@
+awswrangler
+pandas
+numpy
+langchain
+langchain-anthropic
+python-dotenv
+pydantic
+rich
+sqlglot
+fastapi
+uvicorn[standard]
